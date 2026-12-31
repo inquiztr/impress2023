@@ -47,7 +47,7 @@ function Footer() {
                             </li>
                             <li>
                                 <span className={styles.day}>Thurs & Fri:</span>
-                                <span className={styles.time}>11AM - 7PM</span>
+                                <span className={styles.time}>11AM - 6PM</span>
                             </li>
                             <li>
                                 <span className={styles.day}>Sat:</span>
@@ -99,7 +99,7 @@ function Footer() {
                 </div>
             </div>
             <div className={styles.copyright}>
-                © 2025 Impressionable Gifts | Design by{' '}
+                © 2027 Impressionable Gifts | Design by{' '}
                 <a href="https://www.sanborg.com/" rel="nofollow">
                     Sanborg
                 </a>

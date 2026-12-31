@@ -77,7 +77,7 @@ export default function Home() {
                             >
                                 <ExportedImage
                                     src={pic14}
-                                    alt="The Mississauga News Readers Choice 2024 Winner"
+                                    alt="15th Annual Diaper Drive, October 1st - 15th"
                                     width="100"
                                 />
                             </a>
@@ -106,7 +106,7 @@ export default function Home() {
                             >
                                 <ExportedImage
                                     src={pic13}
-                                    alt="The Mississauga News Readers Choice 2024 Winner"
+                                    alt="Community Votes 2025 Platinum & Gold Winner"
                                     width="100"
                                 />
                             </a>
