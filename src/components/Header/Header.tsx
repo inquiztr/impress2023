@@ -5,11 +5,10 @@ import styles from './header.module.scss'
 import logo from '/public/impress-logo.png'
 import ExportedImage from 'next-image-export-optimizer'
 import menuicon from '/public/menuicon.svg'
-import { usePathname, useSearchParams } from 'next/navigation'
+import { usePathname } from 'next/navigation'
 export default function Header() {
     const [isOpen, setIsOpen] = useState(false)
     const pathname = usePathname()
-    const searchParams = useSearchParams()
 
     useEffect(() => {
         // close mobile nav when resizing window
@@ -28,7 +27,7 @@ export default function Header() {
             setIsOpen(false)
         }
         handleRouteChangeStart()
-    }, [pathname, searchParams])
+    }, [pathname])
 
     return (
         <>
